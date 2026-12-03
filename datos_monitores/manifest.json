@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-02T20:55:23+00:00",
+ "actualizado": "2026-12-03T13:39:09+00:00",
  "archivos": {
   "cmf": [
    "reporte_mensual_2013-10.xlsx",
@@ -145,21 +145,24 @@
    "reporte_mensual_2026-06.xlsx",
    "reporte_mensual_2026-07.xlsx",
    "reporte_mensual_2026-08.xlsx",
-   "reporte_mensual_2026-09.xlsx"
+   "reporte_mensual_2026-09.xlsx",
+   "reporte_mensual_2026-10.xlsx"
   ],
   "cmf_balances": [
    "balance_txt_2026-05.zip",
    "balance_txt_2026-06.zip",
    "balance_txt_2026-07.zip",
    "balance_txt_2026-08.zip",
-   "balance_txt_2026-09.zip"
+   "balance_txt_2026-09.zip",
+   "balance_txt_2026-10.zip"
   ],
   "cmf_exterior": [
    "importes_exterior_2026-05.xlsx",
    "importes_exterior_2026-06.xlsx",
    "importes_exterior_2026-07.xlsx",
    "importes_exterior_2026-08.xlsx",
-   "importes_exterior_2026-09.xlsx"
+   "importes_exterior_2026-09.xlsx",
+   "importes_exterior_2026-10.xlsx"
   ],
   "ine": [
    "Base promedio año 2014=100",
@@ -187,6 +190,72 @@
   ]
  },
  "historial": [
+  {
+   "fecha": "2026-12-03T13:39:09+00:00",
+   "nuevos": {
+    "cmf": 40,
+    "ine": 3,
+    "eeff": 6,
+    "razonado": 6
+   },
+   "log": [
+    "CMF reporte_mensual 2026-09: actualizado (542 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-114567_recurso_1.xlsx?ts=1794233928",
+    "CMF reporte_mensual 2026-10: actualizado (532 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-115274_recurso_1.xlsx?ts=1796040702",
+    "CMF balance_txt 2026-09: actualizado (444 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-114577_recurso_1.zip?ts=1794234405",
+    "CMF balance_txt 2026-10: actualizado (448 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-115286_recurso_1.zip?ts=1796042563",
+    "CMF importes_exterior 2026-07: actualizado (41 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113061_recurso_1.xlsx?ts=1787943667",
+    "CMF importes_exterior 2026-07: actualizado (84 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113062_recurso_1.xlsx?ts=1787943801",
+    "CMF importes_exterior 2026-07: actualizado (49 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113063_recurso_1.xlsx?ts=1787943965",
+    "CMF importes_exterior 2026-06: actualizado (322 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113064_recurso_1.xlsx?ts=1787944267",
+    "CMF importes_exterior 2026-06: actualizado (167 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113065_recurso_1.xlsx?ts=1787944434",
+    "CMF importes_exterior 2026-06: actualizado (92 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113066_recurso_1.xlsx?ts=1787944549",
+    "CMF importes_exterior 2026-08: actualizado (528 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113883_recurso_1.xlsx?ts=1790771875",
+    "CMF importes_exterior 2026-08: actualizado (169 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113884_recurso_1.xlsx?ts=1790772008",
+    "CMF importes_exterior 2026-08: actualizado (114 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113885_recurso_1.xlsx?ts=1790772163",
+    "CMF importes_exterior 2026-08: actualizado (49 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113886_recurso_1.xlsx?ts=1790772266",
+    "CMF importes_exterior 2026-08: actualizado (41 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113888_recurso_1.xlsx?ts=1790772438",
+    "CMF importes_exterior 2026-08: actualizado (85 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113889_recurso_1.xlsx?ts=1790772555",
+    "CMF importes_exterior 2026-08: actualizado (48 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113890_recurso_1.xlsx?ts=1790772708",
+    "CMF importes_exterior 2026-07: actualizado (323 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113891_recurso_1.xlsx?ts=1790773005",
+    "CMF importes_exterior 2026-07: actualizado (167 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113892_recurso_1.xlsx?ts=1790773117",
+    "CMF importes_exterior 2026-07: actualizado (100 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-113893_recurso_1.xlsx?ts=1790773277",
+    "CMF importes_exterior 2026-09: actualizado (542 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-114567_recurso_1.xlsx?ts=1794233928",
+    "CMF importes_exterior 2026-09: actualizado (169 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-114568_recurso_1.xlsx?ts=1793359152",
+    "CMF importes_exterior 2026-09: actualizado (114 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-114569_recurso_1.xlsx?ts=1794234033",
+    "CMF importes_exterior 2026-09: actualizado (49 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-114570_recurso_1.xlsx?ts=1793359434",
+    "CMF importes_exterior 2026-09: actualizado (41 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-114571_recurso_1.xlsx?ts=1793359549",
+    "CMF importes_exterior 2026-09: actualizado (77 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-114572_recurso_1.xlsx?ts=1794234116",
+    "CMF importes_exterior 2026-09: actualizado (42 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-114573_recurso_1.xlsx?ts=1794234317",
+    "CMF importes_exterior 2026-08: actualizado (324 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-114574_recurso_1.xlsx?ts=1793360183",
+    "CMF importes_exterior 2026-08: actualizado (167 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-114575_recurso_1.xlsx?ts=1793360329",
+    "CMF importes_exterior 2026-08: actualizado (100 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-114576_recurso_1.xlsx?ts=1793360462",
+    "CMF importes_exterior 2026-10: actualizado (532 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-115274_recurso_1.xlsx?ts=1796040702",
+    "CMF importes_exterior 2026-10: actualizado (162 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-115275_recurso_1.xlsx?ts=1796040865",
+    "CMF importes_exterior 2026-10: actualizado (108 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-115276_recurso_1.xlsx?ts=1796040979",
+    "CMF importes_exterior 2026-10: actualizado (42 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-115277_recurso_1.xlsx?ts=1796041102",
+    "CMF importes_exterior 2026-10: actualizado (34 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-115278_recurso_1.xlsx?ts=1796041214",
+    "CMF importes_exterior 2026-10: actualizado (77 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-115279_recurso_1.xlsx?ts=1796041347",
+    "CMF importes_exterior 2026-10: actualizado (42 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-115282_recurso_1.xlsx?ts=1796041734",
+    "CMF importes_exterior 2026-09: actualizado (325 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-115283_recurso_1.xlsx?ts=1796041993",
+    "CMF importes_exterior 2026-09: actualizado (160 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-115284_recurso_1.xlsx?ts=1796042120",
+    "CMF importes_exterior 2026-09: actualizado (92 KB) desde https://www.cmfchile.cl/portal/estadisticas/626/articles-115285_recurso_1.xlsx?ts=1796042383",
+    "INE Base promedio año 2018=100/Series mensuales desde enero de 2018 a la fecha: actualizado (375 KB)",
+    "INE Base promedio año 2018=100/Serie mensual empalmada, desestacionalizada y tendencia ciclo desde 2005 hasta la fecha: actualizado (51 KB)",
+    "INE Base promedio año 2018=100/Series empalmadas históricas: actualizado (1749 KB)",
+    "EEFF FALAB 2026-09: actualizado (345 KB)",
+    "EEFF CENCOSUD 2026-09: actualizado (259 KB)",
+    "EEFF RIPLEY 2026-09: actualizado (203 KB)",
+    "EEFF SMU 2026-09: actualizado (858 KB)",
+    "EEFF MALLPLAZA 2026-09: actualizado (202 KB)",
+    "EEFF CENCOMALLS 2026-09: actualizado (127 KB)",
+    "Razonado FALAB 2026-09: actualizado (2687 KB)",
+    "Razonado CENCOSUD 2026-09: actualizado (3400 KB)",
+    "Razonado RIPLEY 2026-09: actualizado (1048 KB)",
+    "Razonado SMU 2026-09: actualizado (593 KB)",
+    "Razonado MALLPLAZA 2026-09: actualizado (357 KB)",
+    "Razonado CENCOMALLS 2026-09: actualizado (2771 KB)"
+   ]
+  },
   {
    "fecha": "2026-11-02T20:55:23+00:00",
    "nuevos": {
